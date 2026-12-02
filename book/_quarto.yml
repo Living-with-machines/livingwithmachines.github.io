@@ -29,6 +29,10 @@ book:
     - part: "Census"
       chapters:
         - chapters/census/census_intro.qmd
+        - chapters/census/census_geocoder_addressgb.ipynb
+        - chapters/census/combine_census_railspace_stopsgb.ipynb
+        - chapters/census/beyond_the_tracks_analysis.ipynb
+        - chapters/census/beyond_the_tracks_data_viz.ipynb
     - part: "Maps"
       chapters:
         - chapters/maps/intro.ipynb
@@ -56,8 +60,11 @@ book:
   #       href: index.md
   #     - text: "Newspapers"
   #       href: chapters/newspapers/intro.ipynb
+  #       href: chapters/newspapers/newspaper-metadata.ipynb
   #     - text: "Maps"
   #       href: chapters/maps/intro.ipynb
+  #     - text: "Census"
+  #       href: chapters/census/census_intro.qmd
 
 bibliography: references.bib
 
