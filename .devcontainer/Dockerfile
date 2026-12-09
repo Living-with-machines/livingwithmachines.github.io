@@ -1,5 +1,5 @@
 # Start from the Python 3.9
-FROM python:3.10-bullseye
+FROM python:3.11
 
 # avoid warnings by switching to noninteractive - may turn off later
 ENV DEBIAN_FRONTEND=noninteractive
