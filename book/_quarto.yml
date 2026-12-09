@@ -38,7 +38,10 @@ book:
         - chapters/census/beyond_the_tracks_data_viz.ipynb
     - part: "Maps"
       chapters:
-        - chapters/maps/intro.ipynb
+        - chapters/maps/maps_intro.qmd
+        - chapters/maps/installation.qmd
+        - chapters/maps/maps_OS_one-inch_classification_pipeline.ipynb
+        - chapters/maps/maps_text_spotting_one-inch_pipeline.ipynb
     - chapters/references.qmd
   appendices:
     - appendices/project-summary.qmd
