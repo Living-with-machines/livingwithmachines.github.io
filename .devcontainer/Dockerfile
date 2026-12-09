@@ -7,7 +7,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 # install python
 RUN apt-get update && apt-get install -y \
     # python3.11 \
-    # python3-pip \
+    python3-pip \
     && rm -rf /var/lib/apt/lists/*
 
 # install GDAL
